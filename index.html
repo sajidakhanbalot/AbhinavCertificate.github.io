@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate of Completion | Tech Totz Academy</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@300;400;600;700&family=Allura&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --ink: #0f172a;
+    --muted: #475569;
+    --gold: #c7a34a;
+    --border: #e5e7eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    padding: 20px;
+}
+
+/* ================= CERTIFICATE ================= */
+
+.certificate {
+    position: relative;
+    width: 100%;
+    max-width: 1050px;
+    background: white;
+    padding: 80px 90px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+/* Double Gold Border */
+.certificate::before,
+.certificate::after {
+    content: "";
+    position: absolute;
+    inset: 16px;
+    border: 1px solid rgba(199,163,74,0.45);
+    pointer-events: none;
+}
+
+.certificate::after {
+    inset: 26px;
+    border-color: rgba(199,163,74,0.25);
+}
+
+/* ================= WATERMARK ================= */
+
+.watermark {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.watermark span {
+    font-family: 'Playfair Display', serif;
+    font-size: 140px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: rgba(15, 23, 42, 0.035);
+    transform: rotate(-25deg);
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* ================= CONTENT LAYER ================= */
+
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-name {
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 18px;
+    color: var(--ink);
+}
+
+.brand-tagline {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.certificate-id {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+/* ================= TITLE ================= */
+
+.title {
+    text-align: center;
+    margin: 70px 0 45px;
+}
+
+.title h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--ink);
+}
+
+.title span {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+    letter-spacing: 6px;
+    color: var(--muted);
+}
+
+/* ================= BODY ================= */
+
+.text {
+    max-width: 860px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+.student {
+    margin: 50px 0 30px;
+    text-align: center;
+}
+
+.student-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 68px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.divider {
+    width: 160px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    margin: 22px auto;
+}
+
+/* ================= COURSE ================= */
+
+.course {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.course h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.course p {
+    margin-top: 8px;
+    color: var(--muted);
+}
+
+/* ================= GRADE ================= */
+
+.grade {
+    margin: 52px auto;
+    text-align: center;
+    border: 2px solid var(--gold);
+    padding: 18px 56px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    display: inline-block;
+    color: var(--ink);
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 70px;
+    align-items: end;
+}
+
+.footer-box {
+    text-align: center;
+}
+
+/* Signature */
+.signature {
+    font-family: 'Allura', cursive;
+    font-size: 44px;
+    color: var(--ink);
+    margin-bottom: 6px;
+}
+
+.signature-line {
+    width: 210px;
+    height: 1px;
+    background: var(--ink);
+    margin: 0 auto 10px;
+}
+
+.footer-name {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.footer-role {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* ================= OFFICIAL SEAL ================= */
+
+.seal {
+    position: absolute;
+    bottom: 90px;
+    right: 90px;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 13px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.seal::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border-radius: 50%;
+    border: 1px dashed rgba(199,163,74,0.6);
+}
+
+/* ================= ACTIONS ================= */
+
+.actions {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    gap: 12px;
+}
+
+.actions button {
+    padding: 14px 22px;
+    border: none;
+    background: var(--ink);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ================= PRINT ================= */
+
+@media print {
+    body { background: white; }
+    .actions { display: none; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="certificate">
+
+    <!-- WATERMARK -->
+    <div class="watermark">
+        <span>TECHTOTZ · GRADE</span>
+    </div>
+
+    <div class="content">
+
+        <!-- HEADER -->
+        <div class="header">
+            <div>
+                <div class="brand-name">TECH TOTZ ACADEMY</div>
+                <div class="brand-tagline">Empowering Future Developers</div>
+            </div>
+            <div class="certificate-id">Certificate ID: TT-WD-2026-001</div>
+        </div>
+
+        <!-- TITLE -->
+        <div class="title">
+            <h1>Certificate of Completion</h1>
+            <span>WEB DEVELOPMENT PROGRAM</span>
+        </div>
+
+        <!-- BODY -->
+        <p class="text">
+            This certificate is proudly awarded in recognition of the successful completion
+            of the Front-End Web Development Program and demonstration of professional-level
+            competency in modern web technologies.
+        </p>
+
+        <div class="student">
+            <div class="student-name">ABHINAV KUMAR</div>
+            <div class="divider"></div>
+        </div>
+
+        <div class="course">
+            <h2>Front-End Web Development</h2>
+            <p>HTML5 · CSS3 · Responsive Design Principles</p>
+        </div>
+
+        <div class="grade">
+            GRADE B — PROFICIENT
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-box">
+                <div class="signature">Sajida Khan</div>
+                <div class="signature-line"></div>
+                <div class="footer-role">Developer & Trainer</div>
+            </div>
+
+            <div class="footer-box">
+                <div class="footer-name">10 January 2026</div>
+                <div class="footer-role">Date of Certification</div>
+            </div>
+
+            <div class="footer-box">
+                <div class="footer-name">Tech Totz Academy</div>
+                <div class="footer-role">Authorized Institution</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SEAL -->
+    <div class="seal">
+        OFFICIAL<br>ACADEMY<br>SEAL
+    </div>
+
+</div>
+
+<!-- ACTION BUTTONS -->
+<div class="actions">
+    <button onclick="window.print()">Print</button>
+    <button onclick="window.print()">Save PDF</button>
+</div>
+
+</body>
+</html>
